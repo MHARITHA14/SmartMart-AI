@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Recommendations</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>🛒 SmartMart AI</h2>
+
+        <ul>
+            <li>
+                <a href="/">🏠 Dashboard</a>
+            </li>
+
+            <li>
+                <a href="/analytics">
+                    📊 Customer Analytics
+                </a>
+            </li>
+
+            <li>
+                <a href="/recommendations">
+                    🛍 Product Recommendations
+                </a>
+            </li>
+
+            <li>
+                <a href="/prediction">
+                    📈 Sales Prediction
+                </a>
+            </li>
+
+            <li>
+                <a href="/weather">
+                    🌦 Weather Analysis
+                </a>
+            </li>
+        </ul>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <header>
+            <h1>AI Product Recommendation System</h1>
+        </header>
+
+        <div class="recommendation-layout">
+
+            <!-- Product Selection -->
+            <div class="product-section">
+
+                <h2>Select a Product</h2>
+
+                <div class="product-list">
+
+                    <button onclick="showRecommendations('milk')">
+                        🥛 Milk
+                    </button>
+
+                    <button onclick="showRecommendations('bread')">
+                        🍞 Bread
+                    </button>
+
+                    <button onclick="showRecommendations('butter')">
+                        🧈 Butter
+                    </button>
+
+                    <button onclick="showRecommendations('coffee')">
+                        ☕ Coffee
+                    </button>
+
+                    <button onclick="showRecommendations('eggs')">
+                        🥚 Eggs
+                    </button>
+
+                    <button onclick="showRecommendations('chocolate')">
+                        🍫 Chocolate
+                    </button>
+
+                    <button onclick="showRecommendations('noodles')">
+                        🍜 Noodles
+                    </button>
+
+                    <button onclick="showRecommendations('chips')">
+                        🍟 Chips
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Recommendation Results -->
+            <div class="result-section">
+
+                <h2>Best Combo Recommendations</h2>
+
+                <div id="recommendation-result">
+
+                    <p class="default-text">
+                        Click any product to view AI-based combo recommendations.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

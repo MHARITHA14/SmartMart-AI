@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Prediction</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>🛒 SmartMart AI</h2>
+
+        <ul>
+
+            <li>
+                <a href="/">🏠 Dashboard</a>
+            </li>
+
+            <li>
+                <a href="/analytics">
+                    📊 Customer Analytics
+                </a>
+            </li>
+
+            <li>
+                <a href="/recommendations">
+                    🛍 Product Recommendations
+                </a>
+            </li>
+
+            <li>
+                <a href="/prediction">
+                    📈 Sales Prediction
+                </a>
+            </li>
+
+            <li>
+                <a href="/weather">
+                    🌦 Weather Analysis
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <header>
+            <h1>AI Sales Prediction System</h1>
+        </header>
+
+        <div class="prediction-dashboard">
+
+            <!-- Prediction Form -->
+            <div class="prediction-form-box">
+
+                <h2>🛒 Smart Sales Forecasting</h2>
+
+                <p class="prediction-subtitle">
+                    Enter supermarket details to predict expected sales using AI.
+                </p>
+
+                <form action="/predict" method="POST">
+
+                    <!-- Product Category -->
+                    <div class="form-group">
+
+                        <label>Product Category</label>
+
+                        <select name="category" required>
+
+                            <option value="">Select Category</option>
+
+                            <option value="Food">Food</option>
+
+                            <option value="Beverages">Beverages</option>
+
+                            <option value="Snacks">Snacks</option>
+
+                            <option value="Household">Household</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Quantity -->
+                    <div class="form-group">
+
+                        <label>Quantity</label>
+
+                        <input
+                            type="number"
+                            name="quantity"
+                            placeholder="Enter Quantity"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Unit Price -->
+                    <div class="form-group">
+
+                        <label>Unit Price</label>
+
+                        <input
+                            type="number"
+                            name="price"
+                            placeholder="Enter Unit Price"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Customer Type -->
+                    <div class="form-group">
+
+                        <label>Customer Type</label>
+
+                        <select name="customer_type" required>
+
+                            <option value="">Select Customer Type</option>
+
+                            <option value="Member">Member</option>
+
+                            <option value="Normal">Normal</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Payment Method -->
+                    <div class="form-group">
+
+                        <label>Payment Method</label>
+
+                        <select name="payment" required>
+
+                            <option value="">Select Payment Method</option>
+
+                            <option value="Cash">Cash</option>
+
+                            <option value="Card">Card</option>
+
+                            <option value="E-Wallet">E-Wallet</option>
+
+                        </select>
+
+                    </div>
+
+                    <button type="submit" class="predict-btn">
+
+                        🚀 Predict Sales
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Prediction Result -->
+            <div class="prediction-result-box">
+
+                <h2>📈 AI Prediction Result</h2>
+
+                <div class="result-card">
+
+                    <h3>
+                        {{ prediction_text }}
+                    </h3>
+
+                    <p>
+                        AI analyzes customer purchasing patterns,
+                        product demand, and sales trends to estimate
+                        supermarket revenue predictions.
+                    </p>
+
+                </div>
+
+                <!-- Extra Insights -->
+                <div class="insight-card">
+
+                    <h3>🔥 AI Insights</h3>
+
+                    <ul>
+
+                        <li>✔ High-demand products increase sales.</li>
+
+                        <li>✔ Member customers spend more on average.</li>
+
+                        <li>✔ E-wallet payments improve transaction speed.</li>
+
+                        <li>✔ Bulk quantity purchases raise total revenue.</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+

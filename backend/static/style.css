@@ -1,0 +1,575 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+}
+
+/* Layout */
+
+.container{
+    display: flex;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width: 250px;
+    height: 100vh;
+    background-color: #2c3e50;
+    color: white;
+    padding: 30px 20px;
+    position: fixed;
+}
+
+.sidebar h2{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+/* Sidebar Menu */
+
+.sidebar ul{
+    list-style: none;
+}
+
+/* Sidebar Items */
+
+.sidebar ul li{
+    margin-bottom: 18px;
+    background-color: #34495e;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+/* Sidebar Links */
+
+.sidebar ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    display: block;
+    padding: 18px 20px;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+
+.sidebar ul li:hover{
+    transform: translateX(6px);
+    background-color: #1abc9c;
+}
+
+.sidebar ul li a:hover{
+    color: white;
+}
+
+
+
+/* Main Content */
+
+.main-content{
+    margin-left: 270px;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Header */
+
+header{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Cards */
+
+.cards{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.card{
+    flex: 1;
+    min-width: 250px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.card p{
+    font-size: 30px;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+/* =========================
+   Prediction Dashboard
+========================= */
+
+.prediction-dashboard{
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+/* =========================
+   Prediction Form Box
+========================= */
+
+.prediction-form-box{
+    flex: 1;
+    min-width: 400px;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+.prediction-form-box h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.prediction-subtitle{
+    font-size: 18px;
+    color: gray;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/* =========================
+   Form Styling
+========================= */
+
+.form-group{
+    margin-bottom: 25px;
+}
+
+.form-group label{
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+.form-group input,
+.form-group select{
+    width: 100%;
+    padding: 18px;
+    border-radius: 15px;
+    border: 2px solid #d1d5db;
+    font-size: 18px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus{
+    border-color: #2563eb;
+    box-shadow: 0px 0px 10px rgba(37,99,235,0.2);
+}
+
+/* =========================
+   Predict Button
+========================= */
+
+.predict-btn{
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(135deg,#2563eb,#1d4ed8);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 10px;
+}
+
+.predict-btn:hover{
+    transform: translateY(-4px);
+    box-shadow: 0px 8px 20px rgba(37,99,235,0.3);
+}
+
+/* =========================
+   Prediction Result Box
+========================= */
+
+.prediction-result-box{
+    flex: 1;
+    min-width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.prediction-result-box h2{
+    font-size: 38px;
+    color: #111827;
+}
+
+/* =========================
+   Result Card
+========================= */
+
+.result-card{
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+.result-card h3{
+    font-size: 34px;
+    color: #16a34a;
+    margin-bottom: 20px;
+}
+
+.result-card p{
+    font-size: 18px;
+    color: #4b5563;
+    line-height: 1.7;
+}
+
+/* =========================
+   Insight Card
+========================= */
+
+.insight-card{
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+.insight-card h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #ea580c;
+}
+
+.insight-card ul{
+    padding-left: 20px;
+}
+
+.insight-card li{
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #374151;
+    line-height: 1.6;
+}
+
+
+/* Recommendation Layout */
+
+.recommendation-layout{
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+/* Product Section */
+
+.product-section{
+    flex: 1;
+    min-width: 350px;
+}
+
+/* Result Section */
+
+.result-section{
+    flex: 1;
+    min-width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Section Titles */
+
+.product-section h2,
+.result-section h2{
+    font-size: 40px;
+    margin-bottom: 25px;
+    color: #111;
+}
+
+/* Product Grid */
+
+.product-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+    gap: 20px;
+}
+
+/* Product Cards */
+
+.product-list button{
+    background: white;
+    border: none;
+    padding: 30px 20px;
+    border-radius: 20px;
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Hover Effect */
+
+.product-list button:hover{
+    transform: translateY(-8px);
+    background: #111;
+    color: white;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Recommendation Result */
+
+#recommendation-result{
+    margin-top: 20px;
+}
+
+/* Recommendation Cards */
+
+.combo-card{
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.combo-card:hover{
+    transform: scale(1.03);
+    background: #ececec;
+}
+
+/* Combo Text */
+
+.combo-card h3{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.combo-card p{
+    font-size: 20px;
+    color: #444;
+}
+
+/* Default Text */
+
+.default-text{
+    font-size: 24px;
+    color: gray;
+    margin-top: 20px;
+}
+```
+
+
+.selector-box{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.selector-box select{
+    width: 250px;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+.prediction-page-box{
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    width: 600px;
+}
+
+.prediction-page-box h2{
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+
+.prediction-page-box input{
+    width: 250px;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.prediction-page-box button{
+    padding: 14px 22px;
+    border: none;
+    background-color: #1abc9c;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.prediction-page-box button:hover{
+    background-color: #16a085;
+}
+
+.prediction-result{
+    margin-top: 30px;
+    font-size: 24px;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* =========================
+   Weather Layout
+========================= */
+
+.weather-layout{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* =========================
+   Weather Card Section
+========================= */
+
+.weather-card-section{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 25px;
+}
+
+/* =========================
+   Weather Select Cards
+========================= */
+
+.weather-select-card{
+    background: white;
+    padding: 40px 25px;
+    border-radius: 25px;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    color: #1e293b;
+}
+
+.weather-select-card:hover{
+    transform: translateY(-8px);
+    background: linear-gradient(135deg,#2563eb,#1d4ed8);
+    color: white;
+    box-shadow: 0px 10px 25px rgba(37,99,235,0.3);
+}
+
+/* =========================
+   Weather Result Box
+========================= */
+
+.weather-result-box{
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    min-height: 350px;
+}
+
+.weather-result-box h2{
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+.weather-result-box p{
+    font-size: 20px;
+    line-height: 1.8;
+    color: #4b5563;
+}
+
+/* =========================
+   Season Info Cards
+========================= */
+
+.season-info{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 20px;
+}
+
+.info-card{
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+.info-card:hover{
+    transform: scale(1.03);
+    background: #eff6ff;
+}
+
+.info-card h3{
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+.info-card p{
+    font-size: 18px;
+    color: #374151;
+    line-height: 1.6;
+}
+
+/* =========================
+   Product Recommendation List
+========================= */
+
+.food-list{
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.food-list li{
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+
+

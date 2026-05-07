@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Analysis</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>🛒 SmartMart AI</h2>
+
+        <ul>
+
+            <li>
+                <a href="/">🏠 Dashboard</a>
+            </li>
+
+            <li>
+                <a href="/analytics">
+                    📊 Customer Analytics
+                </a>
+            </li>
+
+            <li>
+                <a href="/recommendations">
+                    🛍 Product Recommendations
+                </a>
+            </li>
+
+            <li>
+                <a href="/prediction">
+                    📈 Sales Prediction
+                </a>
+            </li>
+
+            <li>
+                <a href="/weather">
+                    🌦 Weather Analysis
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <header>
+            <h1>Weather-Based Sales Analysis</h1>
+        </header>
+
+        <div class="weather-layout">
+
+            <!-- Weather Selection Cards -->
+            <div class="weather-card-section">
+
+                <div class="weather-select-card"
+                     onclick="showWeatherData('summer')">
+
+                    ☀️ Summer Season
+
+                </div>
+
+                <div class="weather-select-card"
+                     onclick="showWeatherData('rainy')">
+
+                    🌧 Rainy Season
+
+                </div>
+
+                <div class="weather-select-card"
+                     onclick="showWeatherData('winter')">
+
+                    ❄️ Winter Season
+
+                </div>
+
+                <div class="weather-select-card"
+                     onclick="showWeatherData('storm')">
+
+                    ⛈ Storm Alerts
+
+                </div>
+
+            </div>
+
+            <!-- Dynamic Result Box -->
+            <div class="weather-result-box"
+                 id="weather-result">
+
+                <h2>
+                    🌦 Select a season to view AI-based sales insights
+                </h2>
+
+                <p>
+                    SmartMart AI analyzes seasonal trends,
+                    customer demand and weather conditions
+                    to recommend top-selling supermarket products.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
+

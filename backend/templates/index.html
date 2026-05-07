@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartMart AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <h2>🛒 SmartMart AI</h2>
+
+<ul>
+    <li><a href="/">🏠 Dashboard</a></li>
+
+    <li><a href="/analytics">
+        📊 Customer Analytics
+    </a></li>
+
+    <li><a href="/recommendations">
+        🛍 Product Recommendations
+    </a></li>
+
+    <li><a href="/prediction">
+        📈 Sales Prediction
+    </a></li>
+
+    <li><a href="/weather">
+        🌦 Weather Analysis
+    </a></li>
+</ul>
+
+
+
+        </div>
+
+        <!-- Main Content -->
+
+        <div class="main-content">
+
+            <header>
+                <h1>Intelligent Supermarket Analysis System</h1>
+            </header>
+
+            <!-- Cards -->
+
+            <div class="cards">
+
+                <div class="card">
+                    <h2>Total Sales</h2>
+                    <p>$25,000</p>
+                </div>
+
+                <div class="card">
+                    <h2>Top Product</h2>
+                    <p>Milk</p>
+                </div>
+
+                <div class="card">
+                    <h2>Total Customers</h2>
+                    <p>1,250</p>
+                </div>
+
+            </div>
+
+            <!-- Prediction Section -->
+
+            
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

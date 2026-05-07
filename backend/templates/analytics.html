@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Analytics</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <h2>🛒 SmartMart AI</h2>
+
+            <ul>
+                <li><a href="/">🏠 Dashboard</a></li>
+
+                <li><a href="/analytics">
+                    📊 Customer Analytics
+                </a></li>
+
+                <li><a href="/recommendations">
+                    🛍 Product Recommendations
+                </a></li>
+
+                <li><a href="/prediction">
+                    📈 Sales Prediction
+                </a></li>
+
+                <li><a href="/weather">
+                    🌦 Weather Analysis
+                </a></li>
+            </ul>
+
+        </div>
+
+        <!-- Main Content -->
+
+        <div class="main-content">
+
+            <header>
+                <h1>Customer Analytics Dashboard</h1>
+            </header>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h2>Female Customers</h2>
+                    <p>570</p>
+                </div>
+
+                <div class="card">
+                    <h2>Male Customers</h2>
+                    <p>430</p>
+                </div>
+
+            </div>
+
+            <!-- Graph Images -->
+
+            <div class="graph-section">
+
+                <div class="graph-card">
+                    <h2>Gender Distribution</h2>
+
+                    <img 
+                    src="{{ url_for('static', filename='gender_graph.png') }}"
+                    width="100%">
+                </div>
+
+                <div class="graph-card">
+                    <h2>Top Selling Products</h2>
+
+                    <img 
+                    src="{{ url_for('static', filename='product_graph.png') }}"
+                    width="100%">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+
